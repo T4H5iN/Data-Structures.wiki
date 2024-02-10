@@ -20,3 +20,13 @@
 <details><summary>Theory</summary>
 
 - **[Implement bubble sort algorithm.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class6a.cpp)**</details>
+
+## [12-02-2024]
+
+<details><summary>Theory</summary>
+
+</details>
+
+<details><summary>Lab</summary>
+
+</details>
