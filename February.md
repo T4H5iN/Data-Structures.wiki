@@ -13,7 +13,8 @@
 
 <details><summary>Lab</summary>
 
-- **[Given a sorted array of n (≤ 10^7) random integers and Q (≤ 10^5) queries. In each query, you are provided with a value of k. Now for each query, print the position of k in the array or "-1" if k is not present in the arrary. Record the number of iterations required to solve the problem.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB3/Lab3a.cpp)**</details>
+- **[Given a sorted array in ascending order of n (≤ 10^7) random integers and Q (≤ 10^5) queries. In each query, you are provided with a value of k. Now for each query, print the position of k in the array or "-1" if k is not present in the array. Record the number of iterations required to solve the problem.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB3/Lab3a.cpp)**
+- **[Given a sorted array in descending order of n (≤ 10^7) random integers and Q (≤ 10^5) queries. In each query, you are provided with a value of k. Now for each query, print the position of k in the array or "-1" if k is not present in the array.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB3/Lab3b.cpp)**</details>
 
 ## [08-02-2024]
 
