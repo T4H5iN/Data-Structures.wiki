@@ -30,4 +30,7 @@
 
 <details><summary>Lab</summary>
 
-</details>
+- **[Print the state of the array at every step/iteration. Print the no of swaps required at every step/iteration. Print total no of swaps required in bubble sort for your input array.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB4/Lab4a.cpp)**
+- **[Print the state of the array at every step/iteration. Print the no of swaps required at every step/iteration. Print total no of swaps required in selection sort for your input array.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB4/Lab4b.cpp)**
+- **[Create five different objects of student. Input their information and print them.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB4/Lab4c.cpp)**
+- **[Create five different objects of student. Input their information and print them using method call.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB4/Lab4d.cpp)**</details>
