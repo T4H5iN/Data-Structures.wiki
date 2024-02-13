@@ -26,7 +26,7 @@
 
 <details><summary>Theory</summary>
 
-</details>
+- **[Implement Insertion sort algorithm.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class7a.cpp)**</details>
 
 <details><summary>Lab</summary>
 
