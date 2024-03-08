@@ -41,6 +41,11 @@
 
 - **[Find the factorial of a given number using recursive function.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class8a.cpp)**</details>
 
+<details><summary>Lab</summary>
+
+- **[Implement the multiplication of two matrices A(m x n) and B(n x p).](https://github.com/T4H5iN/Data-Structures/blob/main/LAB5/Lab5a.cpp)**
+- **[A student has following four attributes/properties (name, id , cgpa, age). Input n students information and calculate the average CGPA in the class.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB5/Lab5b.cpp)**</details>
+
 ## [20-02-2024]
 
 <details><summary>Theory</summary>
