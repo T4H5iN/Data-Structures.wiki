@@ -1,3 +1,9 @@
+## [04-03-2024]
+
+<details><summary>Lab</summary>
+
+- **[Dynamic memory allocation with pointers.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB6/Lab6a.cpp)**</details>
+
 ## [07-03-2024]
 
 <details><summary>Theory</summary>
