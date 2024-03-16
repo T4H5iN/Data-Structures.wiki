@@ -15,7 +15,7 @@
 
 <details><summary>Theory</summary>
 
-- **[Find the sum of numbers using Linked List.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class12a.cpp)**</details>
+- **[Print user given numbers using Linked List.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class12a.cpp)**</details>
 
 <details><summary>Lab</summary>
 
