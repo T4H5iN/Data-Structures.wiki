@@ -27,3 +27,19 @@
 <details><summary>Theory</summary>
 
 - **[Find a number using Linked List.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class13a.cpp)**</details>
+
+## [18-03-2024]
+
+<details><summary>Theory</summary>
+
+- **[Insert data at the beginning, at the middle and at the end of a Linked List.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class14a.cpp)**</details>
+
+<details><summary>Lab</summary>
+
+- **[CA student has following four attributes/properties (name, id , cgpa, age). Take input using Linked List and print the average CGPA.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB8/Lab8a.cpp)**</details>
+
+## [21-03-2024]
+
+<details><summary>Theory</summary>
+
+- **[Delete nth node from a Linked List.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class15a.cpp)**</details>
