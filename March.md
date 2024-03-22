@@ -32,7 +32,7 @@
 
 <details><summary>Theory</summary>
 
-- **[Insert data at the beginning, at the middle and at the end of a Linked List.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class14a.cpp)**</details>
+- **[Insert node at the nth position of a Linked List.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class14a.cpp)**</details>
 
 <details><summary>Lab</summary>
 
