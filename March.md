@@ -36,7 +36,7 @@
 
 <details><summary>Lab</summary>
 
-- **[CA student has following four attributes/properties (name, id , cgpa, age). Take input using Linked List and print the average CGPA.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB8/Lab8a.cpp)**</details>
+- **[A student has following four attributes/properties (name, id , cgpa, age). Take input using Linked List and print the average CGPA.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB8/Lab8a.cpp)**</details>
 
 ## [21-03-2024]
 
