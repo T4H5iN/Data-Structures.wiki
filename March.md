@@ -36,7 +36,7 @@
 
 <details><summary>Lab</summary>
 
-- **[A student has following four attributes/properties (name, id , cgpa, age). Take nth students information using Linked List. Find the average CGPA of teh class. Take input using constructor. Print all the information of every student. Add a new student record in the student list.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB8/Lab8a.cpp)**</details>
+- **[A student has following four attributes/properties (name, id , cgpa, age). Take nth students information using Linked List. Find the average CGPA of the class. Take input using constructor. Print all the information of every student. Add a new student record in the student list.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB8/Lab8a.cpp)**</details>
 
 ## [21-03-2024]
 
