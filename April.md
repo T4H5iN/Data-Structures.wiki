@@ -22,7 +22,7 @@
 
 <details><summary>Theory</summary>
 
-- **[Implement Circular Queue.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class19b.cpp)**</details>
+- **[Implement Circular Queue.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class20a.cpp)**</details>
 
 <details><summary>Lab</summary>
 
