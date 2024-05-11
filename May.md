@@ -1,13 +1,15 @@
-## [04-04-2024]
+## [06-06-2024]
 
 <details><summary>Theory</summary>
 
-- **[Implement Doubly Linked List.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class16a.cpp)**
-- **[Implement Circular Linked List.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class16b.cpp)**</details>
-
-## [22-04-2024]
+- **[Implement Adjacency Matrix Representation of an undirected-unweighted Graph.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class22a.cpp)**</details>
 
 <details><summary>Lab</summary>
 
-- **[Stack implementation using STL.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB9/Lab9a.cpp)**
-- **[Stack implementation using Array.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB9/Lab9b.cpp)**</details>
+- **[Prefix to Postfix conversion.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB11/Lab11a.cpp)**</details>
+
+## [09-06-2024]
+
+<details><summary>Theory</summary>
+
+- **[Implement Adjacency Matrix Representation of a directed-weighted Graph.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class23a.cpp)**</details>
