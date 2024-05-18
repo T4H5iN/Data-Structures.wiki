@@ -18,8 +18,8 @@
 
 <details><summary>Lab</summary>
 
-- **[Implement Adjacency List Representation of an undirected-unweighted Graph.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB11/Lab12a.cpp)**
-- **[Implement Adjacency List Representation of an undirected-weighted Graph.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB11/Lab12b.cpp)**</details>
+- **[Implement Adjacency List Representation of an undirected-unweighted Graph.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB12/Lab12a.cpp)**
+- **[Implement Adjacency List Representation of an undirected-weighted Graph.](https://github.com/T4H5iN/Data-Structures/blob/main/LAB12/Lab12b.cpp)**</details>
 
 ## [16-05-2024]
 
