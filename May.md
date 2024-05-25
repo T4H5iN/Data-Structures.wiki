@@ -26,3 +26,9 @@
 <details><summary>Theory</summary>
 
 - **[Implement BFS Graph traversal technique.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class25a.cpp)**</details>
+
+## [20-05-2024]
+
+<details><summary>Theory</summary>
+
+- **[Implement DFS Graph traversal technique.](https://github.com/T4H5iN/Data-Structures/blob/main/TheoryCodes/Class26a.cpp)**</details>
